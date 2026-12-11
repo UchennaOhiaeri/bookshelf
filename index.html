@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bookshelf</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <a href="#" class="logo" data-view="search">Bookshelf</a>
+    <nav aria-label="Main">
+      <button class="tab active" data-view="search" aria-current="page">Discover</button>
+      <button class="tab" data-view="favourites">Favourites <span id="favCount">0</span></button>
+      <button class="tab" data-view="list">Reading list <span id="listCount">0</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="view-search" class="view" aria-labelledby="h-search">
+      <h1 id="h-search">Find your next great read.</h1>
+      <p class="lede">Search millions of titles from Open Library by title or author.</p>
+      <form id="searchForm" role="search">
+        <label class="sr" for="q">Search books</label>
+        <input id="q" type="search" placeholder="Try “Things Fall Apart” or “Chimamanda”" required>
+        <label class="sr" for="field">Search by</label>
+        <select id="field">
+          <option value="q">Title or author</option>
+          <option value="title">Title</option>
+          <option value="author">Author</option>
+        </select>
+        <button type="submit" class="btn">Search</button>
+      </form>
+      <div id="searchStatus" class="state empty" role="status" aria-live="polite">Search for a book to get started.</div>
+      <div id="results" class="grid"></div>
+    </section>
+
+    <section id="view-favourites" class="view" aria-labelledby="h-fav" hidden>
+      <h1 id="h-fav">Favourites</h1>
+      <p class="lede">Books you loved or want to remember.</p>
+      <div id="favStatus" class="state" role="status" aria-live="polite"></div>
+      <div id="favGrid" class="grid"></div>
+    </section>
+
+    <section id="view-list" class="view" aria-labelledby="h-list" hidden>
+      <h1 id="h-list">Reading list</h1>
+      <div class="filters" role="group" aria-label="Filter by reading status">
+        <button class="chip active" data-filter="all" aria-pressed="true">All</button>
+        <button class="chip" data-filter="want" aria-pressed="false">Want to Read</button>
+        <button class="chip" data-filter="reading" aria-pressed="false">Currently Reading</button>
+        <button class="chip" data-filter="done" aria-pressed="false">Completed</button>
+      </div>
+      <div id="listStatus" class="state" role="status" aria-live="polite"></div>
+      <div id="listGrid" class="grid"></div>
+    </section>
+  </main>
+
+  <dialog id="details" aria-labelledby="dTitle">
+    <button class="icon close" data-action="close" aria-label="Close details">✕</button>
+    <div id="dBody"></div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
