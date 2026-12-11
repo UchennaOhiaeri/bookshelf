@@ -2,7 +2,7 @@
 
 A responsive book discovery and reading list app built with HTML, CSS and vanilla JavaScript, powered by the [Open Library API](https://openlibrary.org/developers/api).
 
-**Live demo:** https://YOUR-USERNAME.github.io/bookshelf/
+**Live demo:** https://UchennaOhiaeri.github.io/bookshelf/
 
 ## Features
 
@@ -26,7 +26,7 @@ A responsive book discovery and reading list app built with HTML, CSS and vanill
 ## Run locally
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/bookshelf.git
+git clone https://github.com/UchennaOhiaeri/bookshelf.git
 cd bookshelf
 python -m http.server 8000
 ```
