@@ -1,6 +1,7 @@
 # Bookshelf
 
 ![Bookshelf screenshot](screenshot.png)
+
 A responsive book discovery and reading list app built with HTML, CSS and vanilla JavaScript, powered by the [Open Library API](https://openlibrary.org/developers/api).
 
 **Live demo:** https://UchennaOhiaeri.github.io/bookshelf/
